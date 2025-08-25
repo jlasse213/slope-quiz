@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slope Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Slope Quiz</h1>
+        <canvas id="graph" width="350" height="350"></canvas>
+        <div id="question"></div>
+        <input type="number" id="answer" placeholder="Enter slope" step="any">
+        <div class="button-row">
+            <button id="checkBtn">Check Answer</button>
+            <button id="showSolutionBtn">Show Solution</button>
+            <button id="newQuestionBtn">New Question</button>
+        </div>
+        <div id="feedback"></div>
+        <div id="solution" style="display:none;"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
